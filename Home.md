@@ -28,6 +28,7 @@ git checkout [remote branch] (creates a local branch tracking on the remote bran
 git checkout -b <branch name> <remote>/<branch name> (create a new branch from the remote starting point)
 git branch --merged (list branches that have been merged into master)
 git branch --no-merged (list branches that have not been merged into master)
+git reflog (show your git branch history)
 ```
 
 ## Setting up a diff tool in Git
