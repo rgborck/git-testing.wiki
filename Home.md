@@ -47,18 +47,6 @@ Remember, <Path to editor> has to either use *nix escaped double backslashes or 
     C:/Program Files (x86)/Notepad++/notepad++.exe
     C:\\Program Files (x86)\\Notepad++\\notepad++.exe
 
-
-Following settings rockorz for all tools, feel free to ignore:
-
-    [mergetool]
-      prompt = false
-      keepBackup = false
-    [difftool]
-      no-prompt = true
-    [alias]
-      dt = difftool
-      mt = mergetool
-
 ### KDiff3
     [diff]
       tool = kdiff3
