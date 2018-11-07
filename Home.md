@@ -47,6 +47,9 @@ Remember, <Path to editor> has to either use *nix escaped double backslashes or 
     C:/Program Files (x86)/Notepad++/notepad++.exe
     C:\\Program Files (x86)\\Notepad++\\notepad++.exe
 
+### Using Notepad++ as the default editor on a 64 bit machine
+    git config --global core.editor "'C:/Program Files (x86)/Notepad++/notepad++.exe' -multiInst -notabbar -nosession -noPlugin"
+
 ### KDiff3
     [diff]
       tool = kdiff3
