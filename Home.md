@@ -10,6 +10,7 @@ git push <your_github_fork_name> master (updates your fork on GitHub to reflect 
 git push origin head:qa_oscarfish -f (updates QA to have the origin branch as its head)
 git merge
 git merge --abort
+git mergetool
 git stash (pushes your unstaged changes so you can retrieve your changes later, perhaps run git pull to get latest and pop your stash later)
 git stash list (lists your stashes)
 git stash pop [stash](pushes the changes from the stash back to your working environment)
