@@ -30,6 +30,7 @@ git checkout -b <branch name> <remote>/<branch name> (create a new branch from t
 git branch --merged (list branches that have been merged into master)
 git branch --no-merged (list branches that have not been merged into master)
 git reflog (show your git branch history)
+git diff --name-only `git merge-base origin/master HEAD` (show files changed in a branch compared to master)
 ```
 
 ## Setting up a diff tool in Git
