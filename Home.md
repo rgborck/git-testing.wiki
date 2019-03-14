@@ -1,6 +1,6 @@
 Welcome to the git-testing wiki!
 
-## Git useful commands
+## Git common useful commands
 
 ```bash
 git status
@@ -30,7 +30,17 @@ git checkout -b <branch name> <remote>/<branch name> (create a new branch from t
 git branch --merged (list branches that have been merged into master)
 git branch --no-merged (list branches that have not been merged into master)
 git reflog (show your git branch history)
-git diff --name-only `git merge-base origin/master HEAD` (show files changed in a branch compared to master)
+```
+
+## Git advanced useful commands:
+* show files changed in a branch compared to master
+```
+git diff --name-only `git merge-base origin/master HEAD`
+```
+
+* show files changed between 2 SHAs, just replace the [SHA_begin] and [SHA_end] tags:
+```
+git log --name-only --pretty=oneline --full-index [SHA_begin]^^..[SHA_end] | grep -vE '^[0-9a-f]{40} ' | sort | uniq
 ```
 
 ## Setting up a diff tool in Git
