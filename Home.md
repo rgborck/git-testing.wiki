@@ -43,6 +43,13 @@ git diff --name-only `git merge-base origin/master HEAD`
 git log --name-only --pretty=oneline --full-index [SHA_begin]^^..[SHA_end] | grep -vE '^[0-9a-f]{40} ' | sort | uniq
 ```
 
+# Git Setup
+## Generate SSH key
+https://help.github.com/en/enterprise/2.16/user/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
+
+## Upload SSH public key to GitHub
+https://help.github.com/en/enterprise/2.16/user/articles/adding-a-new-ssh-key-to-your-github-account
+
 ## Setting up a diff tool in Git
 
 Add these settings to your .gitconfig in your specifc repo, or if you want the changes globally, find your global file.
