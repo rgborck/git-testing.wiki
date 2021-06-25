@@ -18,8 +18,8 @@ git stash apply [stash](pushes the changes from the stash back to your working e
 git stash show [stash] (shows the files changed in a stash)
 git stash show -v [stash] (shows the changes in the files in a stash)
 git fetch [repository]
-git log -p <filename>
 git fetch [branch] (fetches the branch locally and tests to see if there will be merge conflicts, use pull after to get the files)
+git log -p <filename>
 git checkout <branch> (updates the working repository to have the current files of the branch requested)
 git branch [branchname] [remoterepository/remotebranch] (may require a git pull afterward to be up to date)
 git branch -D [branchname] (deletes a local branch)
@@ -33,6 +33,10 @@ git reflog (show your git branch history)
 ```
 
 ## Git advanced useful commands:
+* cleanup your git repo regularly (i.e. monthly or when git gui asks about cleaning up).
+```
+git gc --aggressive
+```
 * show files changed in a branch compared to master
 ```
 git diff --name-only `git merge-base origin/master HEAD`
