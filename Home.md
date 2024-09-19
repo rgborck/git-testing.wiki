@@ -8,7 +8,7 @@ git pull origin master[:master] (updates the local master copy to contain origin
 git push origin master:master (updates origin master to have your local master changes)
 git push <your_github_fork_name> master (updates your fork on GitHub to reflect the new changes that were just pushed to origin master)
 git push origin head:qa_oscarfish -f (updates QA to have the origin branch as its head)
-git merge
+git merge [remote]/[branch] (merges local cache of remote branch into the current local branch)
 git merge --abort
 git mergetool
 git stash (pushes your unstaged changes so you can retrieve your changes later, perhaps run git pull to get latest and pop your stash later)
@@ -17,7 +17,8 @@ git stash pop [stash](pushes the changes from the stash back to your working env
 git stash apply [stash](pushes the changes from the stash back to your working environment, but leaves them on the stash)
 git stash show [stash] (shows the files changed in a stash)
 git stash show -v [stash] (shows the changes in the files in a stash)
-git fetch [repository]
+git fetch [repo/remote] (updates the local cache for the remote repo)
+git fetch -p (updates the local cache for the remote repo with purges, so it deletes deleted remote branches in the local cache)
 git fetch [branch] (fetches the branch locally and tests to see if there will be merge conflicts, use pull after to get the files)
 git log -p <filename>
 git checkout <branch> (updates the working repository to have the current files of the branch requested)
